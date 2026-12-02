@@ -25,7 +25,7 @@ for f in sorted(os.listdir(I)):
     if M(Y[k:k+5])>B+.06 and M(Y[k:k+10])>B+.04:g=k;break
   if g is None:L=3;o=None
   else:
-   o=(t[A[g]-1]+t[A[g]])/2 if A[g]>0 else t[A[g]];P=Y[g:];R=Y[:g];Bp=M(R);Bm=M(P[len(P)//3:2*len(P)//3]) if len(P)>6 else M(P);Bl=M(P[-15:]);Bf=M(P[:len(P)//3]);Be=M(P[:7]);Pk=max(M(P[k:k+3]) for k in range(len(P)-2)) if len(P)>=3 else Be
+   o=(t[A[g]-1]+t[A[g]])/2 if A[g]>0 else t[A[g]];P=Y[g:];R=Y[:g];Bp=M(R);Bm=M(P[len(P)//3:2*len(P)//3]);Bl=M(P[-15:]);Bf=M(P[:len(P)//3]);Pk=max(M(P[k:k+3]) for k in range(len(P)-2))
    if len(P)<7 or T[-1]-T[g]<14:L=4;o=None
    elif Bl-Bp<.18 and Pk-Bl>.14:L=2
    elif Bl-Bf>.1 and Bm-Bf>.03 and Bl-Bm>.03:L=0
